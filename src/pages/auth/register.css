@@ -1,0 +1,171 @@
+/* Register page enhancements */
+.register-layout {
+  padding-block: clamp(24px, 10vw, 64px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.register-layout::before,
+.register-layout::after {
+  display: none;
+}
+
+.register-panel {
+  width: min(900px, 96vw);
+  padding: clamp(40px, 6vw, 56px);
+  border-radius: 28px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.96), rgba(249, 250, 255, 0.9));
+  box-shadow: 0 36px 80px rgba(15, 23, 42, 0.18);
+  gap: clamp(28px, 5vw, 36px);
+  position: relative;
+  isolation: isolate;
+}
+
+.register-panel::before {
+  content: "";
+  position: absolute;
+  inset: 12%;
+  border-radius: 32px;
+  background: radial-gradient(95% 80% at 18% 12%, rgba(59, 130, 246, 0.12), transparent 65%),
+    radial-gradient(90% 78% at 80% 90%, rgba(99, 102, 241, 0.12), transparent 60%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.register-panel .auth-panel__header,
+.register-panel .register-form {
+  margin-inline: auto;
+  width: min(100%, 820px);
+}
+
+.register-panel .auth-panel__header {
+  text-align: center;
+}
+
+.register-panel .auth-panel__header {
+  gap: 14px;
+}
+
+.register-panel .auth-panel__header h2 {
+  font-size: clamp(2.1rem, 4.4vw, 2.8rem);
+}
+
+.register-panel .auth-panel__header .muted {
+  font-size: 1.02rem;
+  color: rgba(51, 65, 85, 0.92);
+}
+
+.register-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: clamp(18px, 4vw, 28px);
+  align-items: start;
+}
+
+@media (max-width: 640px) {
+  .register-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+.register-form__group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: clamp(16px, 3vw, 20px);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  box-shadow: 0 18px 36px rgba(15, 23, 42, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.25s ease, border-color 0.2s ease;
+}
+
+.register-form__group:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 28px 54px rgba(79, 70, 229, 0.16);
+  border-color: rgba(99, 102, 241, 0.35);
+}
+
+.register-form__group label {
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(51, 65, 85, 0.92);
+}
+
+.register-form__group .form-control,
+.register-form__group .form-select {
+  background: rgba(244, 248, 255, 0.78);
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+}
+
+.register-form__group .form-control:hover,
+.register-form__group .form-select:hover {
+  border-color: rgba(59, 130, 246, 0.5);
+  background-color: rgba(255, 255, 255, 0.95);
+}
+
+.register-form__group .form-control:focus,
+.register-form__group .form-select:focus {
+  border-color: rgba(99, 102, 241, 0.7);
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.18);
+  background-color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.register-form__group .form-control:focus-visible,
+.register-form__group .form-select:focus-visible {
+  outline: 2px solid #4338ca;
+  outline-offset: 3px;
+}
+
+.register-form__group .form-control.is-invalid,
+.register-form__group .form-select.is-invalid {
+  border-color: rgba(234, 88, 12, 0.78);
+  box-shadow: 0 0 0 4px rgba(234, 88, 12, 0.15);
+}
+
+.register-form__group .form-text,
+.register-form__group .text-danger {
+  margin-top: 4px;
+}
+
+.register-form__group--full {
+  grid-column: 1 / -1;
+}
+
+.register-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.register-submit {
+  align-self: flex-end;
+  padding: 15px 28px;
+  border-radius: 18px;
+  font-size: 1.06rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  box-shadow: 0 16px 40px rgba(79, 70, 229, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.25s ease, filter 0.2s ease;
+}
+
+.register-submit:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+  box-shadow: 0 26px 54px rgba(59, 130, 246, 0.32);
+}
+
+.register-submit:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 4px;
+}
+
+.register-submit:disabled {
+  filter: grayscale(0.25);
+  box-shadow: none;
+}

@@ -1,0 +1,63 @@
+.settings-view {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.settings-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.settings-header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.settings-header p {
+  margin: 0.25rem 0 0;
+  color: #6c757d;
+}
+
+.settings-role {
+  align-self: center;
+  font-size: 0.85rem;
+}
+
+.settings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.settings-section {
+  border: none;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+  border-radius: 16px;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.settings-loading,
+.settings-empty {
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 280px;
+  text-align: center;
+}
+
+.settings-empty p {
+  margin: 0;
+  color: #6c757d;
+}

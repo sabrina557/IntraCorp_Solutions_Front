@@ -1,0 +1,226 @@
+.team-manage {
+  gap: 24px;
+}
+
+.team-manage__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.team-manage__meta-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.team-manage__meta-item {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  color: rgba(71, 85, 105, 0.95);
+  background: rgba(226, 232, 240, 0.6);
+}
+
+.team-manage__tags {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.team-manage__tag {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  background: rgba(37, 99, 235, 0.12);
+}
+
+.team-manage__tag--muted {
+  color: rgba(100, 116, 139, 0.95);
+  background: rgba(226, 232, 240, 0.6);
+}
+
+.team-manage__status--active {
+  background: rgba(34, 197, 94, 0.18);
+  color: #047857;
+  border: 1px solid rgba(22, 163, 74, 0.2);
+}
+
+.manage-users__alert--danger {
+  background: rgba(248, 113, 113, 0.16);
+  color: #b91c1c;
+  border: 1px solid rgba(248, 113, 113, 0.28);
+}
+
+.team-manage__request-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  align-items: end;
+}
+
+.team-manage__request-recipients {
+  margin: 8px 0 0;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(210, 218, 235, 0.85);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.team-manage__request-recipients legend {
+  padding: 0 6px;
+  font-weight: 600;
+  color: var(--color-heading);
+}
+
+.team-manage__request-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.team-manage__request-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  color: var(--color-heading);
+}
+
+.team-manage__request-option input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+}
+
+.team-manage__mode {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  border: 1px solid rgba(210, 218, 235, 0.85);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+}
+
+.team-manage__mode legend {
+  font-weight: 600;
+  color: var(--color-heading);
+  padding: 0 6px;
+}
+
+.team-manage__mode-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  color: var(--color-heading);
+}
+
+.team-manage__mode-option input[type="radio"] {
+  width: 16px;
+  height: 16px;
+}
+
+.team-manage__team-form,
+.team-manage__individual {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.team-manage__team-hint {
+  margin-bottom: 4px;
+}
+
+.team-manage__individual-card {
+  border: 1px solid rgba(210, 218, 235, 0.85);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: rgba(248, 250, 255, 0.65);
+}
+
+.team-manage__individual-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.team-manage__individual-header h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-heading);
+}
+
+.team-manage__individual-remove {
+  border: none;
+  background: transparent;
+  color: rgba(239, 68, 68, 0.9);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.team-manage__individual-remove:hover:enabled {
+  color: rgba(220, 38, 38, 0.95);
+  transform: scale(1.05);
+}
+
+.team-manage__individual-add {
+  align-self: flex-start;
+}
+
+@media (max-width: 768px) {
+  .team-manage__meta {
+    align-items: flex-start;
+  }
+
+  .team-manage__meta-info {
+    justify-content: flex-start;
+  }
+
+  .team-manage__meta-item {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .team-manage__meta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .team-manage__meta-info {
+    justify-content: flex-start;
+  }
+
+  .team-manage__tags {
+    gap: 6px;
+  }
+
+  .team-manage__request-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-manage__individual-card {
+    padding: 12px;
+  }
+}
